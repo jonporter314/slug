@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SLUG Museum</title>
+<meta name="description" content="Saint Louis UnderGround Museum. Home of fossils, rocks, minerals, gems, crystals, and the history and stories of the people who care for them.">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://secure.qgiv.com">
+<link rel="dns-prefetch" href="https://secure.qgiv.com">
+<style>
+:root{--bg:#000;--fg:#fff;--dim:rgba(255,255,255,.6);--line:rgba(255,255,255,.25);
+  --mono:'IBM Plex Mono','Courier New',monospace;--display:'Archivo Black','Arial Black',sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.6 var(--mono);
+  padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0);-webkit-font-smoothing:antialiased}
+a{color:var(--fg)}
+.wrap{width:100%;max-width:640px;margin:0 auto;padding:0 20px}
+
+/* Lockup */
+.hero{min-height:88vh;min-height:88svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:48px 0 32px;text-align:center}
+.hero img{display:block;width:min(340px,62vw);height:auto}
+.hero h1{margin:clamp(14px,3vh,28px) 0 0;font:400 min(28vw,150px)/.82 var(--display);letter-spacing:-.01em}
+.hero .name{margin:18px 0 0;font-size:clamp(13px,1.6vw,16px);letter-spacing:.14em;text-transform:uppercase;color:var(--dim)}
+.down{margin-top:clamp(28px,6vh,56px);font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--dim);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:4px}
+.down:hover,.down:focus-visible{color:var(--fg);border-color:var(--fg);outline:none}
+
+/* Sections */
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{margin:0 0 16px;font:400 clamp(28px,6vw,40px)/1.05 var(--display)}
+p{margin:0 0 14px}
+.fine{font-size:13px;color:var(--dim)}
+
+/* Donation embed */
+.give{position:relative;margin-top:28px;min-height:420px;background:#fff;color:#000}
+.give .qgiv-embed-container{position:relative;z-index:1}
+.give-loader{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;text-align:center;transition:opacity .4s ease}
+.give.ready .give-loader{opacity:0;pointer-events:none}
+.give.done .give-loader{display:none}
+.give-loader p{margin:0;font-size:14px}
+.give-loader .sub{font-size:12px;opacity:.6}
+.give-loader a{color:#000}
+.spin{width:34px;height:34px;border:3px solid rgba(0,0,0,.15);border-top-color:#000;border-radius:50%;animation:spin .9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+
+/* Signup */
+form{margin-top:8px;max-width:420px}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.hp{display:none}
+input{width:100%;background:transparent;border:0;border-bottom:1px solid var(--fg);border-radius:0;color:var(--fg);caret-color:var(--fg);
+  font:400 16px/1.5 var(--mono);padding:8px 0;outline:none;-webkit-appearance:none;appearance:none}
+input::placeholder{color:var(--fg);opacity:.4}
+input:focus-visible{border-bottom-width:2px}
+.btn{margin-top:18px;background:transparent;color:var(--fg);border:1px solid var(--fg);border-radius:0;font:400 15px/1 var(--mono);padding:12px 28px;cursor:pointer}
+.btn:hover,.btn:focus-visible{background:var(--fg);color:var(--bg);outline:none}
+.msg{font-size:13px;color:var(--dim);min-height:1.5em;margin-top:10px}
+
+footer{padding:32px 0 48px;border-top:1px solid var(--line);font-size:13px;color:var(--dim)}
+footer p{margin:0 0 6px}
+footer a{color:var(--dim)}
+footer a:hover{color:var(--fg)}
+@media (prefers-reduced-motion:reduce){.spin{animation:none}.give-loader{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img src="/img/slug.png" width="995" height="614" alt="The SLUG Museum logo, a white slug">
+  <h1>SLUG</h1>
+  <p class="name">Saint Louis UnderGround Museum</p>
+  <a class="down" href="#give">Support SLUG</a>
+</header>
+
+<main class="wrap">
+
+  <section id="give" aria-labelledby="give-h">
+    <h2 id="give-h">Help us dig&nbsp;in.</h2>
+    <p>Welcome to the Saint Louis Underground Museum. Home of fossils, rocks, minerals, gems, crystals, and the history and stories of the people who care for them.</p>
+    <p>Your gift helps SLUG find a home.</p>
+    <p class="fine">SLUG is a program of Paleoheritage, a Missouri nonprofit corporation and 501(c)(3) public charity, EIN&nbsp;41-4577606.</p>
+
+    <div class="give" id="giveBox" aria-busy="true">
+      <div class="give-loader" role="status" aria-live="polite">
+        <div class="spin" aria-hidden="true"></div>
+        <p>Loading the secure donation form&hellip;</p>
+        <p class="sub" id="giveSub">Usually ready in about 5 seconds.</p>
+      </div>
+      <!-- EMBED: paste the SLUG Museum widget code from Bloomerang here (Page URL https://slugmuseum.org/, width 630) -->
+    </div>
+  </section>
+
+  <section aria-labelledby="news-h">
+    <h2 id="news-h">Stay in the&nbsp;loop.</h2>
+    <form id="f" method="POST" name="notify" novalidate>
+      <input type="hidden" name="form-name" value="notify">
+      <p class="hp"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+      <label class="vh" for="e">Email address</label>
+      <input type="email" id="e" name="email" placeholder="your email" autocomplete="email" inputmode="email" enterkeyhint="send" required>
+      <button type="submit" class="btn">Sign up</button>
+      <p class="msg" id="m" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="https://www.instagram.com/slug.museum/">@slug.museum</a> &middot; <a href="https://www.facebook.com/slugmuseum">Facebook</a></p>
+    <p>A program of <a href="https://paleoheritage.org/">Paleoheritage</a></p>
+  </div>
+</footer>
+
+<script>
+/* Donation form loader: hides the spinner once Bloomerang's iframe has loaded */
+(function(){
+  var box=document.getElementById('giveBox'), sub=document.getElementById('giveSub'), t=[];
+  function done(){box.classList.add('ready');box.setAttribute('aria-busy','false');t.forEach(clearTimeout);setTimeout(function(){box.classList.add('done');},450);}
+  function hook(f){if(f.__h)return;f.__h=true;f.addEventListener('load',done);}
+  function scan(){var f=box.querySelector('iframe');if(f)hook(f);}
+  new MutationObserver(scan).observe(box,{childList:true,subtree:true});scan();
+  t.push(setTimeout(function(){sub.textContent='Almost there. Thanks for sticking with us.';},7000));
+  t.push(setTimeout(function(){sub.innerHTML='Taking longer than usual. Try refreshing, or give at <a href="https://secure.qgiv.com/for/slugmuseum">secure.qgiv.com/for/slugmuseum</a>.';},25000));
+  t.push(setTimeout(function(){if(box.querySelector('iframe'))done();},45000));
+})();
+
+/* Email signup (Netlify Forms) */
+(function(){
+  var f=document.getElementById('f'),e=document.getElementById('e'),m=document.getElementById('m');
+  var ok=/^[^\s@]+@[^\s@]+\.[A-Za-z]{2,}$/;
+  var live=/slugmuseum\.(org|com)$|netlify\.app$/.test(location.hostname);
+  f.addEventListener('submit',function(ev){
+    ev.preventDefault();
+    if(!ok.test(e.value.trim())){m.textContent='Enter a full email address.';return;}
+    var send=live?fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()}).then(function(r){if(!r.ok)throw 0;}):Promise.resolve();
+    send.then(function(){f.innerHTML='<p role="status">see you soon.</p>';})
+        .catch(function(){m.textContent='That did not go through. Try again.';});
+  });
+})();
+</script>
+</body>
+</html>
