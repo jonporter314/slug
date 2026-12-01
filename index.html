@@ -99,7 +99,7 @@ footer a:hover{color:var(--fg)}
 
   <section aria-labelledby="news-h">
     <h2 id="news-h">Stay in the&nbsp;loop.</h2>
-    <form id="f" method="POST" name="notify" novalidate>
+    <form id="f" method="POST" name="notify" data-netlify="true" netlify-honeypot="bot-field" novalidate>
       <input type="hidden" name="form-name" value="notify">
       <p class="hp"><label>Leave empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
       <label class="vh" for="e">Email address</label>
