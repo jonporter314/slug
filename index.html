@@ -39,6 +39,7 @@ p{margin:0 0 14px}
 /* Donation embed */
 .give{position:relative;margin-top:28px;min-height:420px;background:#fff;color:#000}
 .give .qgiv-embed-container{position:relative;z-index:1}
+.give iframe{max-width:100%}
 .give-loader{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;text-align:center;transition:opacity .4s ease}
 .give.ready .give-loader{opacity:0;pointer-events:none}
 .give.done .give-loader{display:none}
@@ -82,6 +83,7 @@ footer a:hover{color:var(--fg)}
     <h2 id="give-h">Help us dig&nbsp;in.</h2>
     <p>Everything in SLUG came from underground: fossils, rocks, minerals, gems, crystals, caves, and mines, and the stories of the people who discovered them and cared for them.</p>
     <p>The museum can be underground one day. It doesn't have to be today.</p>
+    <p><strong>Will you be one of the first&nbsp;100?</strong> We're looking for 100 people to give $25 a month. Any monthly amount counts, and a one-time gift helps too.</p>
     <p class="fine">Gifts to SLUG are made through Paleoheritage, a St.&nbsp;Louis 501(c)(3) public charity, EIN&nbsp;41-4577606.</p>
 
     <div class="give" id="giveBox" aria-busy="true">
@@ -90,7 +92,8 @@ footer a:hover{color:var(--fg)}
         <p>Loading the secure donation form&hellip;</p>
         <p class="sub" id="giveSub">Usually ready in about 5 seconds.</p>
       </div>
-      <!-- EMBED: paste the SLUG Museum widget code from Bloomerang here (Page URL https://slugmuseum.org/, width 630) -->
+      <div class="qgiv-embed-container" data-qgiv-embed="true" data-embed-id="98433" data-embed="https://secure.qgiv.com/for/slugmuseum/embed/98433/" data-width="630"></div>
+      <script>(function(w, d, s, id){var js, fjs = d.getElementsByTagName(s)[0];if (d.getElementById(id)) return;js = d.createElement(s); js.id = id;js.src = "https://secure.qgiv.com/resources/core/js/embed.js";fjs.parentNode.insertBefore(js, fjs);})(window, document, 'script', 'qgiv-embedjs');</script>
     </div>
   </section>
 
